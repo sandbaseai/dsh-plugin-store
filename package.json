@@ -88,7 +88,7 @@
     "typescript": "~5.9.3",
     "esbuild": "^0.25.12",
     "lightningcss": "^1.30.2",
-    "vitest": "^3.2.4",
+    "vitest": "^4.1.11",
     "@deepseek-ai/dsh-plugin-manager": "0.2.1-rc.5",
     "@deepseek-ai/schemastery": "~3.18.5"
   }
